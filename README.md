@@ -48,9 +48,9 @@ Follow these instructions to get a copy of the project up and running on your lo
    ```
 
 3. **Set up environment variables:**
-   Create a `.env.local` file in the root of the project and add your TMDB API key:
+   Create a `.env` file in the root of the project and add your TMDB API key:
    ```
-   TMDB_API_KEY=your_tmdb_api_key_here
+   NEXT_PUBLIC_TMDB_API_KEY="your_tmdb_api_key_here"
    ```
 
 4. **Run the development server:**
@@ -70,5 +70,5 @@ This project is configured for easy deployment to [Vercel](https://vercel.com/).
 
 1. Push your code to a GitHub repository.
 2. Import the project into Vercel.
-3. Configure the `TMDB_API_KEY` environment variable in the Vercel project settings.
+3. Configure the `NEXT_PUBLIC_TMDB_API_KEY` environment variable in the Vercel project settings.
 4. Vercel will automatically build and deploy your application.

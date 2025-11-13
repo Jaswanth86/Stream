@@ -45,7 +45,7 @@ const getMovieRecommendationsTool = ai.defineTool({
     })
   ),
   async (input) => {
-    const API_KEY = process.env.TMDB_API_KEY;
+    const API_KEY = process.env.NEXT_PUBLIC_TMDB_API_KEY;
     const BASE = 'https://api.themoviedb.org/3';
     const url = `${BASE}/movie/${input.movieId}/recommendations?api_key=${API_KEY}`;
 
