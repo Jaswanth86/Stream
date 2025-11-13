@@ -6,7 +6,7 @@ import { Star } from 'lucide-react';
 import { Card, CardContent } from './ui/card';
 
 type MovieCardProps = {
-  movie: Partial<Movie>;
+  movie: Partial<Movie> & { id: number; title?: string | null };
 };
 
 export default function MovieCard({ movie }: MovieCardProps) {

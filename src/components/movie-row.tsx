@@ -11,7 +11,7 @@ import {
 
 type MovieRowProps = {
   title: string;
-  movies: Partial<Movie>[];
+  movies: (Partial<Movie> & { id: number; title?: string | null })[];
 };
 
 export default function MovieRow({ title, movies }: MovieRowProps) {

@@ -5,6 +5,7 @@ import { getMovieRecommendations } from '@/ai/flows/movie-recommendations';
 import type { GetMovieRecommendationsOutput } from '@/ai/flows/movie-recommendations';
 import MovieRow from './movie-row';
 import { Skeleton } from './ui/skeleton';
+import type { Movie } from '@/types/movie';
 
 function MovieRowSkeleton() {
   return (
@@ -54,13 +55,9 @@ export default function MovieRecommendations({ movieId }: { movieId: string }) {
     return null;
   }
 
-  const movies = recommendations.map((rec) => ({
+  const movies: (Partial<Movie> & { id: number; title?: string | null })[] = recommendations.map((rec) => ({
     ...rec,
-    id: Number(rec.id),
-    vote_average: 0,
-    backdrop_path: null,
-    overview: '',
-    release_date: '',
+    id: rec.id,
   }));
 
   return <MovieRow title="AI Recommendations" movies={movies} />;
